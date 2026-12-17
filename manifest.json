@@ -1,0 +1,133 @@
+{
+  "title_id": "0004000000138F00",
+  "archive": "AAT-3DS-HD-Thor-Visual-Overlay.zip",
+  "archive_bytes": 57436812,
+  "archive_sha256": "b9ebc5c56349c8e4f68e7b0edd0bd631f47a80220799ecaf21d720fec3a3b614",
+  "files": [
+    {
+      "path": "load/textures/0004000000138F00/tex1_1024x1024_80E11DB01694F69D_8_mip0.png",
+      "bytes": 8320616,
+      "sha256": "151a975cbc904ed981c3d898eca28e2c139a8cfa9088b585931691a144e6b42a"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_14E56A53974C961E_13_mip0.png",
+      "bytes": 2838558,
+      "sha256": "623e587b6d930ed45e1a74063c1a319d98bcbb0afd5deeb14b7a92a20f63e0cb"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_1948E95C7AA330C1_13_mip0.png",
+      "bytes": 2068417,
+      "sha256": "f9e2dc15476f13c72d9cffc2baaaa9a705b45865b271bd623c8cdc0b5ab7a00c"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_2CB71BFDCF679CB7_13_mip0.png",
+      "bytes": 1709076,
+      "sha256": "23c86f1845514cbd6eeeb0e798fffca4d16d3a043636c4d4b0e98c7ed0400bff"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_380664738268B7E4_13_mip0.png",
+      "bytes": 2478101,
+      "sha256": "9f521051260e9cc50b32912b1a49bdc8607b4e001fd5a49994b7c4b5cb879847"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_392B95E84F6E81D8_13_mip0.png",
+      "bytes": 2372861,
+      "sha256": "cc917b04352bbee670de998e13471f8fb3ea667a9b8dedad2d596da01b9aec24"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_4FA6D3B3E8A1A565_13_mip0.png",
+      "bytes": 1646766,
+      "sha256": "b729e55a6ab1389ea13bcce1f6e2ad2d0e3b062dfad2af59f9fbdcc4415f54e3"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_53AA23728536A353_13_mip0.png",
+      "bytes": 2191338,
+      "sha256": "a81df8226f3efa63f4f16fac7b4b6e526a45548c1dba22f828ad7146f5ab78cd"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_5469EBBB5AA34305_13_mip0.png",
+      "bytes": 1654102,
+      "sha256": "c094b8ac5735af4d58a54f1e072818c129769e1073b08d2e98e91c65dabc4996"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_5571DDAC9B9E36E9_13_mip0.png",
+      "bytes": 2164849,
+      "sha256": "d37da91d35133fa2875e2d0bef21b2c84f48a7b01575ea2c647ca69bd83c066c"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_564FA6BAFE608068_13_mip0.png",
+      "bytes": 961194,
+      "sha256": "d16b0810f99ad0e933b1c83001ac6748f95af5a4ddabc2f1cf982bf997465960"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_5D517E9D363249E1_13_mip0.png",
+      "bytes": 1844242,
+      "sha256": "75dad3b5172a18bda166e4219a405a28673acdfdfc35f33dcb06a2b67084f39f"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_5D61A6D789CB4BF1_13_mip0.png",
+      "bytes": 1987262,
+      "sha256": "11f8261c1875582f33c0824b5adaa48db9dce29f506d061b2f95697d5702d231"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_798FFE108878CE97_13_mip0.png",
+      "bytes": 925783,
+      "sha256": "7d0366d2accff0bdb3129115966075b1aa5ec442f78b0e40d91fb93956930161"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_9107B2B12AD8C512_13_mip0.png",
+      "bytes": 1103261,
+      "sha256": "607a5e593e5afaff2b9818e3345448cc5a79561ea22be4755437bd2dc2f07a35"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_91942D5A5ADCF9FB_13_mip0.png",
+      "bytes": 2574016,
+      "sha256": "fd76d0c37f39c9c26ad830ea4c34045263d105e81959117813bbadf3b489ce18"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_9260E1D32AAFA2CD_13_mip0.png",
+      "bytes": 2432394,
+      "sha256": "177f50f6c11d401252806edab0739af53f0178ffb06d8cc106de683e7bda1d76"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_95908FCD6516135B_13_mip0.png",
+      "bytes": 1584105,
+      "sha256": "f1562911f38403250b491fb7877f4f5827675effd75d8e5bcc7fbe2fa9eb8468"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_9F937EE827524E09_13_mip0.png",
+      "bytes": 4337019,
+      "sha256": "5df0aa177314c7df7cac0d972537e0d6eeefc2d10e95ade7eb9c1caf163066c6"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_B4247C06D6F65559_13_mip0.png",
+      "bytes": 1889987,
+      "sha256": "bf88bf99682a84a2851dd825d22360db77a14c376f5a2c8caa4a8d837affea1b"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_C6726C71779172F1_13_mip0.png",
+      "bytes": 2562446,
+      "sha256": "0b582eaba8ed32bdce42a00497e6abd2c43429e1e70a5a3d75c544b80ccbc0a3"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_D7515D6E48809759_13_mip0.png",
+      "bytes": 2279291,
+      "sha256": "585a3dd58ead71ff54ef31027dbe4a60238ff34e4d771ce4519d9a9db9931991"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_E8DA1DA60AA8E00C_13_mip0.png",
+      "bytes": 1310242,
+      "sha256": "44ad4c4bae0940b1beef4c3b259d4cb9a4a175874dfa4b0bd018e33d75175901"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_EA68B11BFF653631_13_mip0.png",
+      "bytes": 2574016,
+      "sha256": "fd76d0c37f39c9c26ad830ea4c34045263d105e81959117813bbadf3b489ce18"
+    },
+    {
+      "path": "load/textures/0004000000138F00/tex1_512x512_F25103CAD678CBF6_13_mip0.png",
+      "bytes": 2209752,
+      "sha256": "3868c6a36f84121362d9fd6a8e21e3ac3530c16acc1f486ee0ddf199fd6fafad"
+    }
+  ]
+}

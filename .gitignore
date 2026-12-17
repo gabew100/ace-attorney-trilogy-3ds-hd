@@ -1,0 +1,10 @@
+*.zip
+*.7z
+*.cia
+*.cci
+*.3ds
+*.bin
+*.sav
+*.elf
+output/
+work/
