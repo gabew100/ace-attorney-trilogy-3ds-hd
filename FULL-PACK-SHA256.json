@@ -1,0 +1,19 @@
+{
+  "title_id": "0004000000138F00",
+  "version": "0.4.0-preview-full+thor-visual",
+  "updated_textures": 25,
+  "parts": [
+    {
+      "name": "AAT-3DS-HD-Full-Part-1-of-2.zip",
+      "size": 1169090835,
+      "sha256": "dd1b7e67c1e2bc071c40e4ecc0d4aa5e1e8e59a2e5b71c4aa9d38e5977cb3402",
+      "zip_entries": 1929
+    },
+    {
+      "name": "AAT-3DS-HD-Full-Part-2-of-2.zip",
+      "size": 1187893229,
+      "sha256": "58760ed6ca2d51010664f3164f7ad127dfa6458d3bc7c2d39e2599f6c756a100",
+      "zip_entries": 1950
+    }
+  ]
+}
